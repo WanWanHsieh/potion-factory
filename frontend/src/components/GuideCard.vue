@@ -3,6 +3,7 @@
 import { computed } from 'vue'
 import { clues, lotsWithSealedNotes, suspectLots } from '../clues'
 import { COMPLAINT_LOT } from '../case1'
+import { DEMO } from '../labels'
 import { game } from '../game'
 import { levelOf } from '../levels'
 import HintBox from './HintBox.vue'
@@ -171,7 +172,7 @@ const submitGuide: Guide = {
 }
 const passedGuide: Guide = {
   title: '過關了',
-  lines: ['最下面有這一關的說明，還有面試時可以怎麼講。'],
+  lines: [`最下面有這一關的說明，還有${DEMO ? '技術重點' : '面試時可以怎麼講'}。`],
 }
 </script>
 

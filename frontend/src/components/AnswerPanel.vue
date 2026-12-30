@@ -3,6 +3,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { submitLevel } from '../api'
 import { game, goTo, markSolved, restart } from '../game'
+import { INTERVIEW_TITLE } from '../labels'
 import type { MixupAnswer, PlanningAnswer } from '../types'
 
 const props = defineProps<{ level: 2 | 3; answer: MixupAnswer | PlanningAnswer }>()
@@ -50,7 +51,7 @@ async function send() {
       <div class="lesson">
         <div class="card"><h3>為什麼</h3><p>{{ result.lesson.reason }}</p></div>
         <div class="card"><h3>MES 怎麼做</h3><p>{{ result.lesson.mes }}</p></div>
-        <div class="card"><h3>面試可以這樣講</h3><p>{{ result.lesson.interview }}</p></div>
+        <div class="card"><h3>{{ INTERVIEW_TITLE }}</h3><p>{{ result.lesson.interview }}</p></div>
       </div>
       <div class="row">
         <button class="btn coral" @click="goTo('home')">回選關</button>
