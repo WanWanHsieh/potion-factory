@@ -188,3 +188,6 @@ class Hint(BaseModel):
     step: int
     total: int
     text: str
+
+class LotStatusUpdate(BaseModel):
+    status: Literal["released", "quarantined"]

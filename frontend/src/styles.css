@@ -225,3 +225,4 @@ legend { padding: 0; margin-bottom: 12px; font-size: 24px; }
 .topbar .steps + .topbar-date { margin-left: 0; }
 .topbar-date { margin-left: auto; }
 .legend-note { display: block; font-weight: 500; }
+td.late { color: #c0392b; font-weight: bold; }

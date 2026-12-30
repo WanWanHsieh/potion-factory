@@ -62,13 +62,14 @@ onMounted(async () => {
         <p v-if="error" class="error" role="alert">{{ error }}</p>
         <div v-else class="table-scroll">
           <table>
-            <thead><tr><th>熬製單</th><th>藥水</th><th>狀態</th><th>到期</th></tr></thead>
+            <thead><tr><th>熬製單</th><th>藥水</th><th>大釜</th><th>狀態</th><th>到期</th></tr></thead>
             <tbody>
               <tr v-for="o in orders" :key="o.wo_no">
                 <th scope="row">{{ o.wo_no }}</th>
                 <td>{{ o.potion_name }}</td>
+                <td>{{ o.cauldron }}</td>
                 <td><StatusChip :status="o.status" /></td>
-                <td>{{ o.days_overdue ? `延誤 ${o.days_overdue} 天` : '今天' }}</td>
+                <td :class="{ late: o.days_overdue }">{{ o.days_overdue ? `延誤 ${o.days_overdue} 天` : '今天' }}</td>
               </tr>
             </tbody>
           </table>

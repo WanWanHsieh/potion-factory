@@ -7,7 +7,7 @@
 from fastapi import APIRouter, HTTPException
 from app.db import Conn
 from fastapi import APIRouter, HTTPException, Query
-from app.schemas import StockItem
+from app.schemas import LotStatusUpdate, StockItem
 
 router = APIRouter(tags=["3. 練習題"])
 
@@ -62,11 +62,34 @@ def list_stock(conn:Conn, ingredient: str | None = None) -> list[StockItem]:
 
 # 第 4 題：找出投料當天已經過期的材料
 @router.get("/quality/expired-issues", summary="第 4 題：過期投料")
-def list_expired_issues():
-    raise HTTPException(501, "第 4 題還沒寫")
+def list_expired_issues(conn: Conn) -> list[dict]:
+    sql = """
+        SELECT w.wo_no,
+               l.lot_no,
+               i.name AS ingredient_name,
+               l.expires_on,
+               (m.issued_at AT TIME ZONE 'Asia/Taipei')::date AS issued_on,
+               (m.issued_at AT TIME ZONE 'Asia/Taipei')::date - l.expires_on AS days_expired
+        FROM material_issues m
+        JOIN work_orders w ON w.id = m.work_order_id
+        JOIN ingredient_lots l ON l.id = m.ingredient_lot_id
+        JOIN ingredients i ON i.id = l.ingredient_id
+        WHERE (m.issued_at AT TIME ZONE 'Asia/Taipei')::date > l.expires_on
+        ORDER BY w.wo_no, l.lot_no
+    """
+    return conn.execute(sql).fetchall()
 
 
 # 第 5 題：封印或解除封印一個批號
 @router.patch("/ingredient-lots/{lot_no}/status", summary="第 5 題：封印材料")
-def update_lot_status(lot_no: str):
-    raise HTTPException(501, "第 5 題還沒寫")
+def update_lot_status(lot_no: str, body: LotStatusUpdate, conn: Conn):
+    sql = """
+        UPDATE ingredient_lots
+        SET status = %(status)s
+        WHERE lot_no = %(lot_no)s
+        RETURNING lot_no, status
+    """
+    lot = conn.execute(sql, {"status": body.status, "lot_no": lot_no}).fetchone()
+    if lot is None:
+        raise HTTPException(404, f"找不到批號 {lot_no}")
+    return lot
