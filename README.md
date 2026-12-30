@@ -2,6 +2,8 @@
 
 用魔法藥水模擬 MES 的工單、投料比對與批號追溯，並做成三關小遊戲：追查事故（批號追溯）、爆炸的大釜（投料防錯）、今天先做哪一張（缺料檢查與排程）。所有資料都是虛構的。
 
+**🧪 線上試玩：<https://wanwanhsieh.github.io/potion-factory/>**
+
 技術：FastAPI、PostgreSQL（psycopg 3）、Vue 3（TypeScript）、pytest
 
 ## 啟動（Windows PowerShell）
@@ -45,4 +47,16 @@ npm install
 npm run dev      # 打開 http://localhost:5173，存檔就會更新
 npm run typecheck  # 檢查型別有沒有寫錯
 npm run build    # 改完後重新產生 dist，8020 的遊戲才會更新
+```
+
+## 線上展示版
+
+GitHub Pages 不能執行 Python 和資料庫，所以線上試玩的是只靠瀏覽器執行的展示版。畫面和本機版相同，API 的回應則事先從後端匯出成 `frontend/src/demo-data.json`。因為答案也在裡面，所以展示版的答案可以從網頁程式中找到，本機版則不會。
+
+推送到 `main` 後，GitHub Actions 會自動更新線上版。改過假資料、提示或判定規則時，要先重新匯出：
+
+```powershell
+cd backend
+.\.venv\Scripts\python scripts/init_db.py      # 重建資料庫
+.\.venv\Scripts\python scripts/export_demo.py  # 更新 demo-data.json
 ```

@@ -1,0 +1,800 @@
+{
+  "board": {
+    "total": 11,
+    "items": [
+      {
+        "wo_no": "WO-001",
+        "potion_name": "治療藥水",
+        "cauldron": "C1",
+        "status": "completed",
+        "planned_qty": 100,
+        "due_date": "2026-12-30",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-002",
+        "potion_name": "飛行藥水",
+        "cauldron": "C2",
+        "status": "completed",
+        "planned_qty": 100,
+        "due_date": "2027-01-04",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-003",
+        "potion_name": "隱形藥水",
+        "cauldron": "C3",
+        "status": "completed",
+        "planned_qty": 100,
+        "due_date": "2027-01-05",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-004",
+        "potion_name": "幸運藥水",
+        "cauldron": "C1",
+        "status": "completed",
+        "planned_qty": 100,
+        "due_date": "2027-01-05",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-005",
+        "potion_name": "治療藥水",
+        "cauldron": "C2",
+        "status": "exploded",
+        "planned_qty": 100,
+        "due_date": "2027-01-06",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-009",
+        "potion_name": "幸運藥水",
+        "cauldron": "C2",
+        "status": "on_hold",
+        "planned_qty": 100,
+        "due_date": "2027-01-06",
+        "days_overdue": 2
+      },
+      {
+        "wo_no": "WO-006",
+        "potion_name": "飛行藥水",
+        "cauldron": "C3",
+        "status": "completed",
+        "planned_qty": 200,
+        "due_date": "2027-01-07",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-007",
+        "potion_name": "隱形藥水",
+        "cauldron": "C1",
+        "status": "brewing",
+        "planned_qty": 200,
+        "due_date": "2027-01-07",
+        "days_overdue": 1
+      },
+      {
+        "wo_no": "WO-012",
+        "potion_name": "治療藥水",
+        "cauldron": "C2",
+        "status": "planned",
+        "planned_qty": 200,
+        "due_date": "2027-01-07",
+        "days_overdue": 1
+      },
+      {
+        "wo_no": "WO-008",
+        "potion_name": "治療藥水",
+        "cauldron": "C2",
+        "status": "completed",
+        "planned_qty": 100,
+        "due_date": "2027-01-08",
+        "days_overdue": 0
+      },
+      {
+        "wo_no": "WO-010",
+        "potion_name": "飛行藥水",
+        "cauldron": "C3",
+        "status": "brewing",
+        "planned_qty": 100,
+        "due_date": "2027-01-08",
+        "days_overdue": 0
+      }
+    ]
+  },
+  "workOrders": {
+    "WO-002": {
+      "wo_no": "WO-002",
+      "potion_name": "飛行藥水",
+      "cauldron": "C2",
+      "status": "completed",
+      "planned_qty": 100,
+      "due_date": "2027-01-04",
+      "note": null,
+      "materials": [
+        {
+          "ingredient_code": "CLOUD",
+          "ingredient_name": "雲絮",
+          "unit": "g",
+          "required_qty": 300.0,
+          "issued_qty": 300.0,
+          "result": "ok",
+          "lots": [
+            {
+              "lot_no": "CLD-701",
+              "qty": 300.0
+            }
+          ]
+        },
+        {
+          "ingredient_code": "DEW",
+          "ingredient_name": "晨露",
+          "unit": "ml",
+          "required_qty": 1500.0,
+          "issued_qty": 1500.0,
+          "result": "ok",
+          "lots": [
+            {
+              "lot_no": "DEW-701",
+              "qty": 1500.0
+            }
+          ]
+        },
+        {
+          "ingredient_code": "DRAGON",
+          "ingredient_name": "龍鱗粉",
+          "unit": "g",
+          "required_qty": 200.0,
+          "issued_qty": 200.0,
+          "result": "ok",
+          "lots": [
+            {
+              "lot_no": "DRG-702",
+              "qty": 200.0
+            }
+          ]
+        }
+      ],
+      "potion_lots": [
+        {
+          "lot_no": "FLY-001",
+          "qty": 60,
+          "shipped_to": "掃帚快遞"
+        },
+        {
+          "lot_no": "FLY-002",
+          "qty": 40,
+          "shipped_to": "天空郵局"
+        }
+      ]
+    },
+    "WO-005": {
+      "wo_no": "WO-005",
+      "potion_name": "治療藥水",
+      "cauldron": "C2",
+      "status": "exploded",
+      "planned_qty": 100,
+      "due_date": "2027-01-06",
+      "note": "大釜爆炸，屋頂已修好",
+      "materials": [
+        {
+          "ingredient_code": "DEW",
+          "ingredient_name": "晨露",
+          "unit": "ml",
+          "required_qty": 2000.0,
+          "issued_qty": 2000.0,
+          "result": "ok",
+          "lots": [
+            {
+              "lot_no": "DEW-702",
+              "qty": 2000.0
+            }
+          ]
+        },
+        {
+          "ingredient_code": "MOON",
+          "ingredient_name": "月光草",
+          "unit": "g",
+          "required_qty": 500.0,
+          "issued_qty": 0.0,
+          "result": "short",
+          "lots": []
+        },
+        {
+          "ingredient_code": "PHOENIX",
+          "ingredient_name": "鳳凰羽",
+          "unit": "piece",
+          "required_qty": 10.0,
+          "issued_qty": 10.0,
+          "result": "ok",
+          "lots": [
+            {
+              "lot_no": "PHX-701",
+              "qty": 10.0
+            }
+          ]
+        },
+        {
+          "ingredient_code": "SUN",
+          "ingredient_name": "日光草",
+          "unit": "g",
+          "required_qty": 0.0,
+          "issued_qty": 500.0,
+          "result": "unplanned",
+          "lots": [
+            {
+              "lot_no": "SUN-701",
+              "qty": 500.0
+            }
+          ]
+        }
+      ],
+      "potion_lots": []
+    }
+  },
+  "traces": {
+    "CLD-701": {
+      "lot_no": "CLD-701",
+      "ingredient_name": "雲絮",
+      "supplier": "雲端牧羊人",
+      "status": "released",
+      "summary": {
+        "used_qty": 1200.0,
+        "work_order_count": 3,
+        "bottles_total": 300,
+        "bottles_shipped": 100,
+        "bottles_in_stock": 200
+      },
+      "work_orders": [
+        {
+          "wo_no": "WO-002",
+          "potion_name": "飛行藥水",
+          "status": "completed",
+          "used_qty": 300.0,
+          "potion_lots": [
+            {
+              "lot_no": "FLY-001",
+              "qty": 60,
+              "shipped_to": "掃帚快遞"
+            },
+            {
+              "lot_no": "FLY-002",
+              "qty": 40,
+              "shipped_to": "天空郵局"
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-006",
+          "potion_name": "飛行藥水",
+          "status": "completed",
+          "used_qty": 600.0,
+          "potion_lots": [
+            {
+              "lot_no": "FLY-003",
+              "qty": 200,
+              "shipped_to": null
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-010",
+          "potion_name": "飛行藥水",
+          "status": "brewing",
+          "used_qty": 300.0,
+          "potion_lots": []
+        }
+      ]
+    },
+    "DEW-701": {
+      "lot_no": "DEW-701",
+      "ingredient_name": "晨露",
+      "supplier": "晨霧採集隊",
+      "status": "released",
+      "summary": {
+        "used_qty": 7300.0,
+        "work_order_count": 4,
+        "bottles_total": 400,
+        "bottles_shipped": 300,
+        "bottles_in_stock": 100
+      },
+      "work_orders": [
+        {
+          "wo_no": "WO-001",
+          "potion_name": "治療藥水",
+          "status": "completed",
+          "used_qty": 2000.0,
+          "potion_lots": [
+            {
+              "lot_no": "HEAL-001",
+              "qty": 100,
+              "shipped_to": "王城醫院"
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-002",
+          "potion_name": "飛行藥水",
+          "status": "completed",
+          "used_qty": 1500.0,
+          "potion_lots": [
+            {
+              "lot_no": "FLY-001",
+              "qty": 60,
+              "shipped_to": "掃帚快遞"
+            },
+            {
+              "lot_no": "FLY-002",
+              "qty": 40,
+              "shipped_to": "天空郵局"
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-003",
+          "potion_name": "隱形藥水",
+          "status": "completed",
+          "used_qty": 1800.0,
+          "potion_lots": [
+            {
+              "lot_no": "INVIS-001",
+              "qty": 100,
+              "shipped_to": null
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-004",
+          "potion_name": "幸運藥水",
+          "status": "completed",
+          "used_qty": 2000.0,
+          "potion_lots": [
+            {
+              "lot_no": "LUCK-001",
+              "qty": 100,
+              "shipped_to": "占卜街商會"
+            }
+          ]
+        }
+      ]
+    },
+    "DRG-702": {
+      "lot_no": "DRG-702",
+      "ingredient_name": "龍鱗粉",
+      "supplier": "南谷龍商",
+      "status": "released",
+      "summary": {
+        "used_qty": 350.0,
+        "work_order_count": 3,
+        "bottles_total": 200,
+        "bottles_shipped": 100,
+        "bottles_in_stock": 100
+      },
+      "work_orders": [
+        {
+          "wo_no": "WO-002",
+          "potion_name": "飛行藥水",
+          "status": "completed",
+          "used_qty": 200.0,
+          "potion_lots": [
+            {
+              "lot_no": "FLY-001",
+              "qty": 60,
+              "shipped_to": "掃帚快遞"
+            },
+            {
+              "lot_no": "FLY-002",
+              "qty": 40,
+              "shipped_to": "天空郵局"
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-003",
+          "potion_name": "隱形藥水",
+          "status": "completed",
+          "used_qty": 100.0,
+          "potion_lots": [
+            {
+              "lot_no": "INVIS-001",
+              "qty": 100,
+              "shipped_to": null
+            }
+          ]
+        },
+        {
+          "wo_no": "WO-007",
+          "potion_name": "隱形藥水",
+          "status": "brewing",
+          "used_qty": 50.0,
+          "potion_lots": []
+        }
+      ]
+    }
+  },
+  "waitingOrders": [
+    {
+      "wo_no": "WO-009",
+      "potion_name": "幸運藥水",
+      "planned_qty": 100,
+      "due_date": "2027-01-06",
+      "materials": [
+        {
+          "ingredient_name": "晨露",
+          "unit": "ml",
+          "need_qty": 2000.0,
+          "stock_qty": 3600.0
+        },
+        {
+          "ingredient_name": "日光草",
+          "unit": "g",
+          "need_qty": 300.0,
+          "stock_qty": 1200.0
+        }
+      ]
+    },
+    {
+      "wo_no": "WO-011",
+      "potion_name": "隱形藥水",
+      "planned_qty": 100,
+      "due_date": "2027-01-12",
+      "materials": [
+        {
+          "ingredient_name": "晨露",
+          "unit": "ml",
+          "need_qty": 1800.0,
+          "stock_qty": 3600.0
+        },
+        {
+          "ingredient_name": "龍鱗粉",
+          "unit": "g",
+          "need_qty": 100.0,
+          "stock_qty": 2100.0
+        },
+        {
+          "ingredient_name": "月光草",
+          "unit": "g",
+          "need_qty": 250.0,
+          "stock_qty": 1500.0
+        },
+        {
+          "ingredient_name": "影子粉",
+          "unit": "g",
+          "need_qty": 400.0,
+          "stock_qty": 1800.0
+        }
+      ]
+    },
+    {
+      "wo_no": "WO-012",
+      "potion_name": "治療藥水",
+      "planned_qty": 200,
+      "due_date": "2027-01-07",
+      "materials": [
+        {
+          "ingredient_name": "晨露",
+          "unit": "ml",
+          "need_qty": 4000.0,
+          "stock_qty": 3600.0
+        },
+        {
+          "ingredient_name": "月光草",
+          "unit": "g",
+          "need_qty": 1000.0,
+          "stock_qty": 1500.0
+        },
+        {
+          "ingredient_name": "鳳凰羽",
+          "unit": "piece",
+          "need_qty": 20.0,
+          "stock_qty": 70.0
+        }
+      ]
+    }
+  ],
+  "hints": {
+    "1": [
+      {
+        "step": 1,
+        "total": 3,
+        "text": "先把三批材料都追溯一次，再拆開所有紙條。接著看線索筆記，找標著「喝了沒事」的藥水。"
+      },
+      {
+        "step": 2,
+        "total": 3,
+        "text": "FLY-003 用了雲絮 CLD-701，喝了沒事，所以雲絮沒有問題。用同樣的方法檢查晨露 DEW-701，剩下的那批就是元凶。"
+      },
+      {
+        "step": 3,
+        "total": 3,
+        "text": "元凶是龍鱗粉 DRG-702。雲絮有 FLY-003 證明沒事，晨露有 HEAL-001 和 LUCK-001 證明沒事，只剩它沒有。召回令要封印 DRG-702，勾選用過它的 FLY-001、FLY-002、INVIS-001，並停止還在熬的 WO-007。"
+      }
+    ],
+    "2": [
+      {
+        "step": 1,
+        "total": 3,
+        "text": "一次只看一種材料。從咒語書規定的第一項開始，到實際投的材料裡找有沒有同樣的名字。"
+      },
+      {
+        "step": 2,
+        "total": 3,
+        "text": "咒語書有寫、大釜裡沒有的，是忘了投。大釜裡有、咒語書沒寫的，是投錯了。注意看，有兩種材料的名字很像。"
+      },
+      {
+        "step": 3,
+        "total": 3,
+        "text": "忘了投的是月光草，投錯的是日光草。兩種都是 500 g，只差一個字，看起來就是拿錯了。"
+      }
+    ],
+    "3": [
+      {
+        "step": 1,
+        "total": 3,
+        "text": "先不要看到期日。每張單的每種材料，都比一比「還需要」和「庫存」哪個大。"
+      },
+      {
+        "step": 2,
+        "total": 3,
+        "text": "只要有一種材料的庫存不夠，那張單就不能開始。先把它排除，再從剩下的單裡選到期日最早的。"
+      },
+      {
+        "step": 3,
+        "total": 3,
+        "text": "缺料的是 WO-012：晨露需要 4000 ml，庫存只有 3600 ml。剩下的 WO-009 是 1 月 6 日到期，WO-011 是 1 月 12 日到期，所以先做 WO-009。"
+      }
+    ]
+  },
+  "spellbook": [
+    {
+      "keywords": [
+        "元凶",
+        "兇手",
+        "凶手",
+        "答案",
+        "哪一批",
+        "哪批"
+      ],
+      "answer": "咒語書只寫作法和症狀，沒有寫這次是哪一批出錯。試試看追溯每個批號，比較喝了沒事的客人。",
+      "source": "咒語書〈使用說明〉"
+    },
+    {
+      "keywords": [
+        "尾巴",
+        "症狀",
+        "副作用",
+        "毛"
+      ],
+      "answer": "龍鱗粉或雲絮混入動物毛屑，會讓喝的人長出尾巴。",
+      "source": "咒語書〈材料異常與症狀〉"
+    },
+    {
+      "keywords": [
+        "保存",
+        "過期",
+        "期限"
+      ],
+      "answer": "材料要放在陰涼處，過了有效日期就不能再投入大釜。",
+      "source": "咒語書〈材料保存〉"
+    },
+    {
+      "keywords": [
+        "召回",
+        "封印"
+      ],
+      "answer": "確認有問題的材料要先封印。用過它的藥水都要處理，還在大釜裡的也要停下來。",
+      "source": "咒語書〈召回守則〉"
+    },
+    {
+      "keywords": [
+        "隱形"
+      ],
+      "answer": "每 100 瓶隱形藥水要用：影子粉 400 g、月光草 250 g、龍鱗粉 100 g、晨露 1800 ml。",
+      "source": "咒語書〈隱形藥水〉"
+    },
+    {
+      "keywords": [
+        "治療"
+      ],
+      "answer": "每 100 瓶治療藥水要用：月光草 500 g、鳳凰羽 10 根、晨露 2000 ml。",
+      "source": "咒語書〈治療藥水〉"
+    },
+    {
+      "keywords": [
+        "幸運"
+      ],
+      "answer": "每 100 瓶幸運藥水要用：四葉草 100 片、日光草 300 g、晨露 2000 ml。",
+      "source": "咒語書〈幸運藥水〉"
+    },
+    {
+      "keywords": [
+        "飛行",
+        "材料",
+        "配方"
+      ],
+      "answer": "每 100 瓶飛行藥水要用：雲絮 300 g、龍鱗粉 200 g、晨露 1500 ml。",
+      "source": "咒語書〈飛行藥水〉"
+    }
+  ],
+  "spiritUnknown": {
+    "answer": "我翻遍咒語書也沒找到，所以我不知道。換個問法試試看？",
+    "source": null
+  },
+  "recall": {
+    "answer": {
+      "quarantine_lot": "DRG-702",
+      "potion_lots": [
+        "FLY-001",
+        "FLY-002",
+        "INVIS-001"
+      ],
+      "stop_work_orders": [
+        "WO-007"
+      ]
+    },
+    "summary": {
+      "bottles_total": 200,
+      "bottles_shipped": 100,
+      "bottles_in_stock": 100
+    }
+  },
+  "levels": {
+    "2": {
+      "DEW|DEW": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "DEW|PHOENIX": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "DEW|SUN": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：答對了"
+        ],
+        "lesson": null
+      },
+      "MOON|DEW": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：答對了",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "MOON|PHOENIX": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：答對了",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "MOON|SUN": {
+        "correct": true,
+        "feedback": [
+          "忘了投的材料：答對了",
+          "投錯的材料：答對了"
+        ],
+        "lesson": {
+          "reason": "治療藥水要用月光草，投進去的卻是日光草。兩種材料只差一個字，用眼睛看很容易拿錯。",
+          "mes": "這叫「投料防錯」。投料前先掃描材料條碼，系統比對工單的配方，不對就不讓你投，錯誤就不會進到大釜。",
+          "interview": "我把配方的應投量和實際投料放在一起比對，用 FULL JOIN 同時找出「該投沒投」和「不該投卻投了」的材料。"
+        }
+      },
+      "PHOENIX|DEW": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "PHOENIX|PHOENIX": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：再想想"
+        ],
+        "lesson": null
+      },
+      "PHOENIX|SUN": {
+        "correct": false,
+        "feedback": [
+          "忘了投的材料：再想想",
+          "投錯的材料：答對了"
+        ],
+        "lesson": null
+      }
+    },
+    "3": {
+      "WO-009|WO-009": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：答對了"
+        ],
+        "lesson": null
+      },
+      "WO-009|WO-011": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      },
+      "WO-009|WO-012": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      },
+      "WO-011|WO-009": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：答對了"
+        ],
+        "lesson": null
+      },
+      "WO-011|WO-011": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      },
+      "WO-011|WO-012": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：再想想",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      },
+      "WO-012|WO-009": {
+        "correct": true,
+        "feedback": [
+          "缺料的熬製單：答對了",
+          "要先做的熬製單：答對了"
+        ],
+        "lesson": {
+          "reason": "WO-012 的晨露還差 400 ml，現在開始也做不完。其他兩張材料都夠，WO-009 最早到期，所以先做它。",
+          "mes": "這叫「缺料檢查與排程」。工單開始前先確認材料齊全，再依到期日決定順序，才不會做到一半停下來等料。",
+          "interview": "我用配方算出每張工單還需要多少材料，扣掉已經投的，再和可用庫存比較。過期和封印的批號不算在庫存裡。"
+        }
+      },
+      "WO-012|WO-011": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：答對了",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      },
+      "WO-012|WO-012": {
+        "correct": false,
+        "feedback": [
+          "缺料的熬製單：答對了",
+          "要先做的熬製單：再想想"
+        ],
+        "lesson": null
+      }
+    }
+  }
+}

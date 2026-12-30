@@ -1,4 +1,4 @@
-// 選關畫面的關卡清單。這裡沒有答案，答案只在後端。
+// 選關畫面的關卡清單。這裡沒有答案，答案在後端（線上展示版則在 demo-data.json）。
 import type { Screen } from './game'
 
 export type LevelId = 1 | 2 | 3

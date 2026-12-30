@@ -7,6 +7,8 @@ import type {
 // <T> 是泛型：呼叫時才決定回傳哪一種資料，例如 request<LotTrace>(...) 會得到 LotTrace。
 // 這只是告訴 TypeScript 資料長什麼樣子，執行時不會真的檢查。
 async function request<T>(path: string, options?: RequestInit): Promise<T> {
+  // 展示版沒有後端。一般版打包時，這一行和展示資料都會被拿掉
+  if (import.meta.env.MODE === 'demo') return (await import('./demo')).demoRequest(path, options) as T
   let res: Response
   try {
     res = await fetch(path, options)

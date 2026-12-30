@@ -1,4 +1,4 @@
-// 第一關固定不變的內容。這裡沒有答案，答案只在後端。
+// 第一關固定不變的內容。這裡沒有答案，答案在後端（線上展示版則在 demo-data.json）。
 import cloud from './assets/cloud.webp'
 import dew from './assets/dew.webp'
 import dragon from './assets/dragon.webp'
