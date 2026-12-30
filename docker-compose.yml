@@ -1,0 +1,14 @@
+# 資料庫。用 pgvector 映像檔，第 2 週做 RAG 時不必換。
+services:
+  db:
+    image: pgvector/pgvector:pg18-trixie
+    environment:
+      POSTGRES_USER: potion
+      POSTGRES_PASSWORD: potion
+      POSTGRES_DB: potion
+    ports:
+      - "127.0.0.1:5433:5432"   # 用 5433，避免和電腦上原有的 PostgreSQL 衝突
+    volumes:
+      - potion-data:/var/lib/postgresql
+volumes:
+  potion-data:
